@@ -44,6 +44,7 @@
 	  <Protobuf Include="Grpc\Version.proto" />
 	  <Protobuf Include="Grpc\Definition.proto" />
 	  <Protobuf Include="Grpc\Currency.proto" />
+	  <Protobuf Include="Grpc\Player.proto" />
 	</ItemGroup>
 
 </Project>

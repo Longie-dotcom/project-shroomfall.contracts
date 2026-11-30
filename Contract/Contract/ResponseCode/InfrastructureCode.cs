@@ -27,6 +27,13 @@
             public static string PayOSChecksumKeyMissing = Format("payos-checksum-key-missing");
             public static string PayOSReturnUrlMissing = Format("payos-return-url-missing");
             public static string PayOSCancelUrlMissing = Format("payos-cancel-url-missing");
+            public static string GmailClientIdMissing = Format("gmail-client-id-missing");
+            public static string GmailClientSecretMissing = Format("gmail-client-secret-missing");
+            public static string GmailRefreshTokenMissing = Format("gmail-refresh-token-missing");
+            public static string GmailSenderMissing = Format("gmail-sender-missing");
+            public static string DiscordBotTokenMissing = Format("discord-bot-token-missing");
+            public static string DiscordGuildIdMissing = Format("discord-guild-id-missing");
+            public static string DiscordReportChannelIdMissing = Format("discord-report-channel-id-missing");
         }
 
         public static class MessagingConfigurationCode
@@ -174,6 +181,22 @@
         #endregion
 
         #region Utility
+        public static class PlayerGrpcClientCode
+        {
+            private static string Format(string problem) => Code("player-grpc-client", problem);
+
+            public static string LookupFailed = Format("lookup-failed");
+        }
+
+        public static class DiscordReportBotCode
+        {
+            private static string Format(string problem) => Code("discord-report-bot", problem);
+
+            public static string NotReady = Format("not-ready");
+            public static string ChannelNotFound = Format("channel-not-found");
+            public static string PostFailed = Format("post-failed");
+        }
+
         public static class CurrencyGrpcClientCode
         {
             private static string Format(string problem) => Code("currency-grpc-client", problem);
@@ -186,6 +209,14 @@
             private static string Format(string problem) => Code("google-token-validator", problem);
 
             public static string GoogleValidatationFailed = Format("google-validation-failed");
+        }
+
+        public static class EmailServiceCode
+        {
+            private static string Format(string problem) => Code("email-service", problem);
+
+            public static string InvalidRecipient = Format("invalid-recipient");
+            public static string SendFailed = Format("send-failed");
         }
 
         public static class PaymentServiceCode

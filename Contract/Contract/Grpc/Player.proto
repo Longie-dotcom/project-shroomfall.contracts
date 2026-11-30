@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option csharp_namespace = "Contract.Grpc.Player";
+
+package player;
+
+service PlayerService {
+    rpc GetPlayerOwner (GetPlayerOwnerRequest)
+        returns (GetPlayerOwnerResponse);
+}
+
+message GetPlayerOwnerRequest {
+    string player_instance_id = 1;
+}
+
+message GetPlayerOwnerResponse {
+    string user_id = 1;
+}

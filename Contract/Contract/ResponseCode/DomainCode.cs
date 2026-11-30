@@ -18,6 +18,8 @@
             public static string ExpiredRefreshToken = Format("expired-refresh-token");
             public static string InvalidDob = Format("invalid-dob");
             public static string InvalidGender = Format("invalid-gender");
+            public static string InvalidDeactivationReason = Format("invalid-deactivation-reason");
+            public static string AccountDeactivated = Format("account-deactivated");
         }
 
         public static class PasswordCode
@@ -75,6 +77,16 @@
             public static string InvalidBundleId = Format("invalid-bundle-id");
             public static string InvalidStatusTransition = Format("invalid-status-transition");
             public static string PaidAmountMismatch = Format("paid-amount-mismatch");
+        }
+
+        public static class PlayerReportCode
+        {
+            private static string Format(string problem) => Code("player-report", problem);
+
+            public static string InvalidUserId = Format("invalid-user-id");
+            public static string InvalidDescription = Format("invalid-description");
+            public static string InvalidNote = Format("invalid-note");
+            public static string AlreadyResolved = Format("already-resolved");
         }
         #endregion
 

@@ -65,6 +65,27 @@
             public static string LocalizationFileSchemaParseFailed = Format("localization-file-schema-parse-failed");
         }
 
+        public static class ReportHandlerCode
+        {
+            private static string Format(string problem) => Code("report-handler", problem);
+
+            // Create Player Report Handler
+            public static string ImageMissing = Format("image-missing");
+            public static string ImageTooLarge = Format("image-too-large");
+            public static string ImageTypeInvalid = Format("image-type-invalid");
+            public static string TargetPlayerNotFound = Format("target-player-not-found");
+            public static string TargetIsReporter = Format("target-is-reporter");
+            public static string ReporterNotFound = Format("reporter-not-found");
+            public static string TooManyPendingReports = Format("too-many-pending-reports");
+
+            // Resolve Player Report Handler
+            public static string ReportNotFound = Format("report-not-found");
+            public static string TargetUserNotFound = Format("target-user-not-found");
+
+            // Player Owner Handler (game service)
+            public static string PlayerInstanceIdMissing = Format("player-instance-id-missing");
+        }
+
         public static class PaymentHandlerCode
         {
             private static string Format(string problem) => Code("payment-handler", problem);
