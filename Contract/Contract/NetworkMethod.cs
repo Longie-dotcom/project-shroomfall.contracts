@@ -17,6 +17,7 @@
         public const string OnNotificationPushed = "OnNotificationPushed";
         public const string OnPlayerRespawned = "OnPlayerRespawned";
         public const string OnQuestProgressUpdated = "OnQuestProgressUpdated";
+        public const string OnPlayerBanned = "OnPlayerBanned";
 
         public const string OnDefinitionUpdated = "OnDefinitionUpdated";
 

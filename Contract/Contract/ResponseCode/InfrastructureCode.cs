@@ -186,6 +186,7 @@
             private static string Format(string problem) => Code("player-grpc-client", problem);
 
             public static string LookupFailed = Format("lookup-failed");
+            public static string KickFailed = Format("kick-failed");
         }
 
         public static class DiscordReportBotCode

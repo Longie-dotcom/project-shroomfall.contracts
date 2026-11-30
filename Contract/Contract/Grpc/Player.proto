@@ -7,6 +7,8 @@ package player;
 service PlayerService {
     rpc GetPlayerOwner (GetPlayerOwnerRequest)
         returns (GetPlayerOwnerResponse);
+    rpc KickPlayer (KickPlayerRequest)
+        returns (KickPlayerResponse);
 }
 
 message GetPlayerOwnerRequest {
@@ -15,4 +17,12 @@ message GetPlayerOwnerRequest {
 
 message GetPlayerOwnerResponse {
     string user_id = 1;
+}
+
+message KickPlayerRequest {
+    string user_id = 1;
+    string reason = 2;
+}
+
+message KickPlayerResponse {
 }
