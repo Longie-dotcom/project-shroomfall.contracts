@@ -41,6 +41,7 @@ namespace Contract.DTO.Definition.WorldDomain
         public int MaxCount { get; set; }
         public string RoomDefinitionID { get; set; } = string.Empty;
         public string EntityDefinitionID { get; set; } = string.Empty;
+        public string? FromRoomDefinitionID { get; set; } // Player rules only: the room the player arrives from; null = the room's default spawn
     }
 
 #if NET9_0
