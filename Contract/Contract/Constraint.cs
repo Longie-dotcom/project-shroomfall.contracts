@@ -4,8 +4,12 @@ namespace Contract
 {
     public static class Constraint
     {
-        // Combat instance ID generation
-        public const int ACCESS_TOKEN_EXPIRY_MINUTES = 15;
+        // Moderation rules
+        public const int MAX_IMAGE_BYTES = 8 * 1024 * 1024; // under Discord's 10 MB upload limit
+        public const int MAX_PENDING_REPORTS_PER_REPORTER = 3; // keeps one player from flooding the moderator channel
+
+        // Token rules
+        public const int ACCESS_TOKEN_EXPIRY_MINUTES = 300;
         public const int REFRESH_TOKEN_EXPIRY_DAYS = 7;
 
         // Default versioning
