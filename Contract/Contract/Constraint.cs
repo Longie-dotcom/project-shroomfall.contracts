@@ -56,14 +56,6 @@ namespace Contract
         // Admin constraints
         public const string ADMIN_REALTIME_GROUP = "Admin";
 
-        // Static world
-        public static readonly IReadOnlyCollection<(string DefinitionKey, string SpatialId)> STATIC_HUB_ROOM_MAPS =
-            new HashSet<(string DefinitionKey, string SpatialId)>
-            {
-                ("village", "village"),
-                ("forest", "forest"),
-            };
-
         // Supported locales
         public const string DEFAULT_LOCALE = "en-US";
         public const string VIETNAMESE_LOCALE = "vi-VN";
