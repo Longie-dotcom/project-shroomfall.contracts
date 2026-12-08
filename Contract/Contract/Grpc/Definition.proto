@@ -10,6 +10,8 @@ service DefinitionService {
 }
 
 message DefinitionCacheRequest {
+    // true: reload the cache only (no world bootstrap), used when the game missed a partial release
+    bool full_resync = 1;
 }
 
 message DefinitionCacheResponse {
