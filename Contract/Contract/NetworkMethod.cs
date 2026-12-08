@@ -6,6 +6,7 @@
         public const string OnEntityActed = "OnEntityActed";
         public const string OnEntityVitalChanged = "OnEntityVitalChanged";
         public const string OnPlayerCharacteristicSync = "OnPlayerCharacteristicSync";
+        public const string OnPlayerEffectSync = "OnPlayerEffectSync";
         public const string OnInventoryItemChanged = "OnInventoryItemChanged";
         public const string OnInventoryCleared = "OnInventoryCleared";
         public const string OnEconomicUpdated = "OnEconomicUpdated";
