@@ -43,6 +43,10 @@ namespace Contract
         public const int TICK_RATE = 60;
         public const float DELTA_TIME = 1f / TICK_RATE;
 
+        // Reconnect constraints
+        public static readonly int[] RECONNECT_RETRY_SECONDS = { 0, 2, 10, 30 }; // client automatic reconnect delays, 42 s in total
+        public const int SESSION_UNLOAD_GRACE_SECONDS = 60; // server keeps a dropped player loaded this long; must exceed the sum of RECONNECT_RETRY_SECONDS
+
         // Chat constraints
         public const int CHAT_HISTORY_LIMIT = 50; // oldest message is dropped past this
         public const int CHAT_MESSAGE_MAX_LENGTH = 200;
