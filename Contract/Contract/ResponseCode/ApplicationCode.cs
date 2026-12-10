@@ -160,6 +160,13 @@
             public static string DropItemSessionNotFound = Format("drop-item-session-not-found");
             public static string DropItemPlayerInstanceNotFound = Format("drop-item-player-instance-not-found");
             public static string DropItemTransformMissing = Format("drop-item-transform-missing");
+
+            // Destroy World Object Handler
+            public static string DestroyWorldObjectSessionNotFound = Format("destroy-world-object-session-not-found");
+            public static string DestroyWorldObjectPlayerInstanceNotFound = Format("destroy-world-object-player-instance-not-found");
+            public static string DestroyWorldObjectTargetNotFound = Format("destroy-world-object-target-not-found");
+            public static string DestroyWorldObjectNotPersonalRoom = Format("destroy-world-object-not-personal-room");
+            public static string DestroyWorldObjectNotPickable = Format("destroy-world-object-not-pickable");
         }
 
         public static class QuestHandlerCode
