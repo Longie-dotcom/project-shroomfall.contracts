@@ -11,18 +11,18 @@ namespace Contract.DTO.Feature.Party.Response
 #endif
     public class PartyDTO
     {
-        public string Code { get; set; } = string.Empty; // 6 digits
+        public string Code { get; set; } = string.Empty;
         public string OwnerUserID { get; set; } = string.Empty;
         public string RunDefinitionID { get; set; } = string.Empty;
         public int StartLevel { get; set; }
-        public int CurrentLevel { get; set; } // the run level being played; equals StartLevel while pending
+        public int CurrentLevel { get; set; }
         public int FinalLevel { get; set; }
         public PartyState State { get; set; }
-        public int BossesRemaining { get; set; } // the exit opens at 0
+        public int BossesRemaining { get; set; }
 #if NET9_0
         [TsOptional]
 #endif
-        public float? ExitCountdown { get; set; } // seconds left, set while every live player stands on an exit
+        public float? ExitCountdown { get; set; }
         public List<PartyMemberDTO> Members { get; set; } = new List<PartyMemberDTO>();
     }
 
@@ -39,11 +39,11 @@ namespace Contract.DTO.Feature.Party.Response
 #if NET9_0
         [TsOptional]
 #endif
-        public float? ReviveRemaining { get; set; } // seconds left at the current reviver count, set while being revived
+        public float? ReviveRemaining { get; set; }
 #if NET9_0
         [TsOptional]
 #endif
-        public float? ExitRemaining { get; set; } // final level only: each player leaves alone after standing on an exit this long
+        public float? ExitRemaining { get; set; }
     }
 
 #if NET9_0
@@ -52,7 +52,7 @@ namespace Contract.DTO.Feature.Party.Response
     public class PartyRemovedDTO
     {
         public string Code { get; set; } = string.Empty;
-        public string Reason { get; set; } = string.Empty; // left | kicked | wiped | cleared | disbanded
+        public string Reason { get; set; } = string.Empty;
     }
 
 #if NET9_0

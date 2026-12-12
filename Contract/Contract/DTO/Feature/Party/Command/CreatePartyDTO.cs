@@ -10,6 +10,6 @@ namespace Contract.DTO.Feature.Party.Command
     public class CreatePartyDTO
     {
         public string RunDefinitionID { get; set; } = string.Empty;
-        public int StartLevel { get; set; } // at most the owner's level; fixed once created
+        public int StartLevel { get; set; }
     }
 }

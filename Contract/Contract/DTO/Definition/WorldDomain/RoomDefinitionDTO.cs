@@ -41,7 +41,7 @@ namespace Contract.DTO.Definition.WorldDomain
         public int MaxCount { get; set; }
         public string RoomDefinitionID { get; set; } = string.Empty;
         public string EntityDefinitionID { get; set; } = string.Empty;
-        public string? FromRoomDefinitionID { get; set; } // Player rules only: the room the player arrives from; null = the room's default spawn
+        public string? FromRoomDefinitionID { get; set; }
     }
 
 #if NET9_0
@@ -70,7 +70,7 @@ namespace Contract.DTO.Definition.WorldDomain
     public class RunLevelDTO
     {
         public string RunDefinitionID { get; set; } = string.Empty;
-        public int LevelNumber { get; set; } // 1..N without gaps; N is the run's final level
-        public string RoomDefinitionID { get; set; } = string.Empty; // several rooms on one level: one is picked at random
+        public int LevelNumber { get; set; }
+        public string RoomDefinitionID { get; set; } = string.Empty;
     }
 }
