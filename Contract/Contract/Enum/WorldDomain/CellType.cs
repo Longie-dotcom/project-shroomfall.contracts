@@ -10,6 +10,7 @@ namespace Contract.Enum.WorldDomain
     public enum CellType
     {
         Walkable,
-        NonWalkable
+        NonWalkable,
+        Exit // walkable; a team room exit
     }
 }

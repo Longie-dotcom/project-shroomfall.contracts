@@ -59,6 +59,13 @@
             public static string RoomFileInvalidJson = Format("room-file-invalid-json");
             public static string RoomFileSchemaParseFailed = Format("room-file-schema-parse-failed");
 
+            // Import Run Definition Handler
+            public static string RunFilePayloadEmpty = Format("run-file-payload-empty");
+            public static string RunFileInvalidJson = Format("run-file-invalid-json");
+            public static string RunFileSchemaParseFailed = Format("run-file-schema-parse-failed");
+            public static string RunLevelsInvalid = Format("run-levels-invalid");
+            public static string RunRoomInvalid = Format("run-room-invalid");
+
             // Import Localization Entry Handler
             public static string LocalizationFilePayloadEmpty = Format("localization-file-payload-empty");
             public static string LocalizationFileInvalidJson = Format("localization-file-invalid-json");
@@ -359,6 +366,18 @@
             public static string RunAlreadyRegistered = Format("run-already-registered");
             public static string PlayerAlreadyInRun = Format("player-already-in-run");
             public static string PlayerAlreadyRegistered = Format("player-already-registered");
+            public static string SessionNotFound = Format("session-not-found");
+            public static string PlayerAlreadyInParty = Format("player-already-in-party");
+            public static string PlayerNotInParty = Format("player-not-in-party");
+            public static string PartyNotFound = Format("party-not-found");
+            public static string PartyNotPending = Format("party-not-pending");
+            public static string PartyFull = Format("party-full");
+            public static string NotPartyOwner = Format("not-party-owner");
+            public static string LevelTooLow = Format("level-too-low");
+            public static string RunDefinitionNotFound = Format("run-definition-not-found");
+            public static string RunLevelNotFound = Format("run-level-not-found");
+            public static string KickTargetInvalid = Format("kick-target-invalid");
+            public static string TickFailed = Format("tick-failed");
         }
 
         public static class ResidencyServiceCode

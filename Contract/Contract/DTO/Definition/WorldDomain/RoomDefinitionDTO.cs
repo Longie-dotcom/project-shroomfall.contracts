@@ -55,4 +55,22 @@ namespace Contract.DTO.Definition.WorldDomain
         public int Y { get; set; }
         public int Z { get; set; }
     }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/world-domain")]
+#endif
+    public class RunDefinitionDTO
+    {
+        public string Id { get; set; } = string.Empty;
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/world-domain")]
+#endif
+    public class RunLevelDTO
+    {
+        public string RunDefinitionID { get; set; } = string.Empty;
+        public int LevelNumber { get; set; } // 1..N without gaps; N is the run's final level
+        public string RoomDefinitionID { get; set; } = string.Empty; // several rooms on one level: one is picked at random
+    }
 }

@@ -21,5 +21,7 @@ namespace Contract.DTO.Definition.EntityDomain.Component
         public bool IsAIControlled { get; set; }
         public string EquippedItemDefinitionID { get; set; } = string.Empty;
         public float AttackRange { get; set; }
+        public bool IsBoss { get; set; } // every boss in a team room must die before its exit opens
+        public float ExperienceReward { get; set; } // exp for dealing this entity's full health in damage
     }
 }

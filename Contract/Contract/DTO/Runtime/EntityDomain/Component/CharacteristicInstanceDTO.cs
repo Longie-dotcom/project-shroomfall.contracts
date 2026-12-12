@@ -15,6 +15,7 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
         public List<AttributeValueInstanceDTO> Cores { get; set; } = new List<AttributeValueInstanceDTO>();
         public List<AttributeValueInstanceDTO> Vitals { get; set; } = new List<AttributeValueInstanceDTO>();
         public int CurrentLevel { get; set; }
+        public float Experience { get; set; } // whole part = CurrentLevel, fraction = progress to the next level
     }
 
 #if NET9_0

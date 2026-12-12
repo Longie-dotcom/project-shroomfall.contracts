@@ -28,5 +28,6 @@ namespace Contract.DTO.Messaging
         public bool FullEffects { get; set; }
         public bool FullRooms { get; set; }
         public bool FullLocales { get; set; }
+        public bool FullRuns { get; set; } // runs always resend whole: they are small
     }
 }

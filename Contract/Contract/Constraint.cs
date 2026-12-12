@@ -37,6 +37,20 @@ namespace Contract
         public const int PLAYER_DEATH_DROP_ITEM_COUNT = 5; // random unequipped stacks dropped on death
         public const float PLAYER_RESPAWN_HEALTH_RATE = 0.6f; // health restored to 60% of max on respawn
 
+        // Party / team room rules
+        public const int PARTY_MAX_MEMBERS = 6;
+        public const int PARTY_CODE_LENGTH = 6; // digits
+        public const float PARTY_PENDING_OFFLINE_TIMEOUT_SECONDS = 60f; // a pending party with every member offline is deleted
+        public const float PARTY_NO_LIVE_WIPE_SECONDS = 10f; // live players all offline this long = wipe
+        public const float PARTY_EXIT_COUNTDOWN_SECONDS = 3f;
+        public const float PARTY_REVIVE_SECONDS = 15f; // with one reviver; divided by the reviver count
+        public const float PARTY_REVIVE_RANGE = 1.2f; // reviver must stand this close to the downed player
+        public const float PARTY_REVIVE_HEALTH_RATE = 0.2f; // on revive, and when carried to the next level
+
+        // Experience rules: exp to go from level L to L+1 = BASE * L^EXPONENT
+        public const float EXPERIENCE_BASE = 100f;
+        public const float EXPERIENCE_EXPONENT = 1.5f;
+
         // Ticking constraints
         public const float RESIDENCY_TICK_PER_SECOND = 1f;
         public const float RESIDENCY_REPORT_PER_SECOND = 10f;

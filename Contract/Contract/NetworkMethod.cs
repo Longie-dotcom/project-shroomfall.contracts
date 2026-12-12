@@ -19,6 +19,11 @@
         public const string OnPlayerRespawned = "OnPlayerRespawned";
         public const string OnQuestProgressUpdated = "OnQuestProgressUpdated";
         public const string OnPlayerBanned = "OnPlayerBanned";
+        public const string OnExperienceChanged = "OnExperienceChanged";
+
+        public const string OnPartyUpdated = "OnPartyUpdated"; // PartyDTO, to every member
+        public const string OnPartyRemoved = "OnPartyRemoved"; // PartyRemovedDTO, to the member(s) no longer in it
+        public const string OnPartyRoomChanged = "OnPartyRoomChanged"; // SaveGameDTO, when the party moves a player (run start, next level, wipe, run end)
 
         public const string OnDefinitionUpdated = "OnDefinitionUpdated";
 

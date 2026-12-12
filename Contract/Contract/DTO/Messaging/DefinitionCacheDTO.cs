@@ -34,6 +34,9 @@ namespace Contract.DTO.Messaging
         public List<EntitySpawnRuleDTO> EntitySpawnRules { get; set; } = new List<EntitySpawnRuleDTO>();
         public List<CellDTO> Cells { get; set; } = new List<CellDTO>();
 
+        public List<RunDefinitionDTO> Runs { get; set; } = new List<RunDefinitionDTO>();
+        public List<RunLevelDTO> RunLevels { get; set; } = new List<RunLevelDTO>();
+
         public List<LocaleDTO> Locales { get; set; } = new List<LocaleDTO>();
     }
 }

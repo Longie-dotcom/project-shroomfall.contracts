@@ -23,6 +23,9 @@ namespace Contract.DTO.Feature.Design.Response
 
         public List<RoomDefinitionDTO> Rooms { get; set; } = new List<RoomDefinitionDTO>();
 
+        public List<RunDefinitionDTO> Runs { get; set; } = new List<RunDefinitionDTO>();
+        public List<RunLevelDTO> RunLevels { get; set; } = new List<RunLevelDTO>();
+
         public List<LocaleDTO> Locales { get; set; } = new List<LocaleDTO>();
     }
 }
