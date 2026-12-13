@@ -13,5 +13,10 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
     {
         public string SkinID { get; set; } = string.Empty;
         public HSV SkinColor { get; set; } = new HSV();
+        public string HairID { get; set; } = string.Empty;
+        public string ShirtID { get; set; } = string.Empty;
+        public string PantID { get; set; } = string.Empty;
+        public string ShoeID { get; set; } = string.Empty;
+        public string AccessoryID { get; set; } = string.Empty;
     }
 }

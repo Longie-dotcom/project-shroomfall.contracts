@@ -13,6 +13,8 @@
             public static string InvalidName = Format("invalid-name");
             public static string MissingAuth = Format("missing-auth");
             public static string PasswordNotSet = Format("password-not-set");
+            public static string WrongCurrentPassword = Format("wrong-current-password");
+            public static string SamePassword = Format("same-password");
             public static string InvalidCredentials = Format("invalid-credentials");
             public static string InvalidRefreshToken = Format("invalid-refresh-token");
             public static string ExpiredRefreshToken = Format("expired-refresh-token");

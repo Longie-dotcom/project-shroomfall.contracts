@@ -132,6 +132,7 @@
             public static string UpdateAppearancePlayerInstanceNotFound = Format("update-appearance-player-instance-not-found");
             public static string UpdateAppearanceComponentMissing = Format("update-appearance-component-missing");
             public static string UpdateAppearanceTransformMissing = Format("update-appearance-transform-missing");
+            public static string UpdateAppearanceLayerInvalid = Format("update-appearance-layer-invalid");
 
             // Update Ownership Handler
             public static string UpdateOwnershipSessionNotFound = Format("update-ownership-session-not-found");
@@ -219,6 +220,9 @@
 
             // Update Profile Handler
             public static string UpdateProfileUserNotFound = Format("update-profile-user-not-found");
+
+            // Change Password Handler
+            public static string ChangePasswordUserNotFound = Format("change-password-user-not-found");
         }
         #endregion
 
