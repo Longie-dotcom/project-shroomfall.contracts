@@ -223,6 +223,10 @@
 
             // Change Password Handler
             public static string ChangePasswordUserNotFound = Format("change-password-user-not-found");
+
+            // Manage User Handlers
+            public static string ManageUserNotFound = Format("manage-user-not-found");
+            public static string ManageUserSelfChange = Format("manage-user-self-change");
         }
         #endregion
 

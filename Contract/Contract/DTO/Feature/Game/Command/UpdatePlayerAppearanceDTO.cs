@@ -10,7 +10,7 @@ namespace Contract.DTO.Feature.Game.Command
 #endif
     public class UpdatePlayerAppearanceDTO
     {
-        public string SkinID { get; set; } = string.Empty;
+        // The body comes from the player definition and cannot be changed here
         public HSV SkinColor { get; set; } = new HSV();
 
         // Optional layers drawn over the skin; empty means none
