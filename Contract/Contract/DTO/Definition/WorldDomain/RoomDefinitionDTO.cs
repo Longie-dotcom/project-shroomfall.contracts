@@ -1,6 +1,7 @@
 ﻿using Contract.DTO.Definition.LocalizationDomain;
 using Contract.Enum.WorldDomain;
 using System;
+using System.Collections.Generic;
 #if NET9_0
 using TypeGen.Core.TypeAnnotations;
 #endif
@@ -62,6 +63,15 @@ namespace Contract.DTO.Definition.WorldDomain
     public class RunDefinitionDTO
     {
         public string Id { get; set; } = string.Empty;
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/world-domain")]
+#endif
+    // A run with its levels, for the designer list; the game cache keeps runs and levels in separate lists
+    public class RunDefinitionDetailDTO : RunDefinitionDTO
+    {
+        public List<RunLevelDTO> Levels { get; set; } = new List<RunLevelDTO>();
     }
 
 #if NET9_0
