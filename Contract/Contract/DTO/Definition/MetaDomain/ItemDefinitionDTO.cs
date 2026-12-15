@@ -58,6 +58,10 @@ namespace Contract.DTO.Definition.MetaDomain
         [TsOptional]
 #endif
         public TradingConfigDTO? TradingConfig { get; set; }
+#if NET9_0
+        [TsOptional]
+#endif
+        public UpgradeConfigDTO? UpgradeConfig { get; set; }
 
         public CostConfigDTO CostConfig { get; set; } = new CostConfigDTO();
 
@@ -122,8 +126,26 @@ namespace Contract.DTO.Definition.MetaDomain
 #endif
     public class TradingConfigDTO
     {
-        public string NPCSellerID { get; set; } = string.Empty;
         public int Price { get; set; }
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/meta-domain")]
+#endif
+    public class UpgradeConfigDTO
+    {
+        // One step per quality jump; a missing step means the item can't be upgraded from that quality
+        public List<UpgradeStepDTO> Steps { get; set; } = new List<UpgradeStepDTO>();
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/meta-domain")]
+#endif
+    public class UpgradeStepDTO
+    {
+        public ItemQuality From { get; set; }
+        public int Price { get; set; }
+        public List<RequiredMaterialDTO> Materials { get; set; } = new List<RequiredMaterialDTO>();
     }
 
 #if NET9_0

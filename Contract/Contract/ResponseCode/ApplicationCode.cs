@@ -164,6 +164,10 @@
             public static string SellItemSessionNotFound = Format("sell-item-session-not-found");
             public static string SellItemPlayerInstanceNotFound = Format("sell-item-player-instance-not-found");
 
+            // Upgrade Item Handler
+            public static string UpgradeItemSessionNotFound = Format("upgrade-item-session-not-found");
+            public static string UpgradeItemPlayerInstanceNotFound = Format("upgrade-item-player-instance-not-found");
+
             // Drop Item Handler
             public static string DropItemSessionNotFound = Format("drop-item-session-not-found");
             public static string DropItemPlayerInstanceNotFound = Format("drop-item-player-instance-not-found");
@@ -256,6 +260,7 @@
             public static string InvalidRequiredMaterialsQuantity = Format("invalid-required-materials-quantity");
             public static string InvalidRequiredMaterialsDuplicated = Format("invalid-required-materials-duplicated");
             public static string InvalidRequiredMaterialsSelfCrafted = Format("invalid-required-materials-self-crafted");
+            public static string InvalidUpgradeConfig = Format("invalid-upgrade-config");
         }
 
         public static class DefinitionComponentFactoryCode
@@ -297,6 +302,13 @@
             public static string SellMissingInventory = Format("sell-missing-inventory");
             public static string SellItemNotFound = Format("sell-item-not-found");
             public static string SellItemEquipped = Format("sell-item-equipped");
+            public static string UpgradeMissingInventory = Format("upgrade-missing-inventory");
+            public static string UpgradeMissingTransform = Format("upgrade-missing-transform");
+            public static string UpgradeItemNotFound = Format("upgrade-item-not-found");
+            public static string UpgradeItemEquipped = Format("upgrade-item-equipped");
+            public static string UpgradeItemNotUpgradable = Format("upgrade-item-not-upgradable");
+            public static string UpgradeNotEnoughMaterials = Format("upgrade-not-enough-materials");
+            public static string UpgradeNotEnoughMoney = Format("upgrade-not-enough-money");
         }
 
         // World Service

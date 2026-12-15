@@ -31,6 +31,17 @@ namespace Contract
         public const float SELL_PRICE_REDUCTION = 0.05f; // player gets 5% less than the buy price when selling
         public const int MAX_ACTIVE_QUESTS = 3;
 
+        // Item quality scales every effect an item applies (weapon damage, equipment stats, consumables)
+        public static float QualityMultiplier(Enum.MetaDomain.Item.ItemQuality quality)
+        {
+            switch (quality)
+            {
+                case Enum.MetaDomain.Item.ItemQuality.Medium: return 1.2f;
+                case Enum.MetaDomain.Item.ItemQuality.High: return 1.5f;
+                default: return 1f;
+            }
+        }
+
         public const float DROP_ITEM_OFFSET = 1.5f; // distance from the player a dropped item lands, so it isn't re-picked instantly
 
         // Player death rules

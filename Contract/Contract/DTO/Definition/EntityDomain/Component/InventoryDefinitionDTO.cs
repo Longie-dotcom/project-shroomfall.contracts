@@ -20,6 +20,8 @@ namespace Contract.DTO.Definition.EntityDomain.Component
 
         public int SlotCount { get; set; }
         public List<InventoryEntryDTO> DefaultItems { get; set; } = new List<InventoryEntryDTO>();
+        // Item types this entity may use; empty = no restriction
+        public List<ItemType> AllowedItemTypes { get; set; } = new List<ItemType>();
     }
 
 #if NET9_0
