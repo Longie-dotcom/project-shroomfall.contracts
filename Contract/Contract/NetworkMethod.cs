@@ -9,6 +9,7 @@
         public const string OnPlayerEffectSync = "OnPlayerEffectSync";
         public const string OnInventoryItemChanged = "OnInventoryItemChanged";
         public const string OnInventoryCleared = "OnInventoryCleared";
+        public const string OnItemCooldownStarted = "OnItemCooldownStarted";
         public const string OnEconomicUpdated = "OnEconomicUpdated";
         public const string OnEntitySpawned = "OnEntitySpawned";
         public const string OnEntityDespawned = "OnEntityDespawned";
