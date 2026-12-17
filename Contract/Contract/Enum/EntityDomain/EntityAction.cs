@@ -16,5 +16,6 @@ namespace Contract.Enum.EntityDomain
         DAMAGED = 3,
         SHOOT = 4,
         NONE = 5,
+        CAST = 6,
     }
 }
