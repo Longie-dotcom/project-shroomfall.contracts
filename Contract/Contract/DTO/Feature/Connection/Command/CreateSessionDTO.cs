@@ -1,4 +1,5 @@
-﻿#if NET9_0
+﻿using Contract.DTO.Feature.Game.Command;
+#if NET9_0
 using TypeGen.Core.TypeAnnotations;
 #endif
 
@@ -9,6 +10,9 @@ namespace Contract.DTO.Feature.Connection.Command
 #endif
     public class CreateSessionDTO
     {
+        // The start room, which decides the player class
         public string RoomDefinitionID { get; set; } = string.Empty;
+        public string PlayerName { get; set; } = string.Empty;
+        public UpdatePlayerAppearanceDTO Appearance { get; set; } = new UpdatePlayerAppearanceDTO();
     }
 }

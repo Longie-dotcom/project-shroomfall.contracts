@@ -24,6 +24,10 @@
             
             // Load Session Handler
             public static string LoadSessionUnauthorizedPlayer = Format("load-session-unauthorized-player");
+
+            // Create Session Handler
+            public static string CreateSessionRoomInvalid = Format("create-session-room-invalid");
+            public static string CreateSessionAppearanceInvalid = Format("create-session-appearance-invalid");
         }
 
         public static class DesignHandlerCode
