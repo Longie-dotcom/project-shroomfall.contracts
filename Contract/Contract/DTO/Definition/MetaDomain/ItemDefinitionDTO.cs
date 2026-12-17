@@ -25,8 +25,16 @@ namespace Contract.DTO.Definition.MetaDomain
         [TsOptional]
 #endif
         public int? MaxDurability { get; set; }
-        // Seconds before the same item can be used again (reduced by CooldownReduction)
-        public float Cooldown { get; set; }
+        // Seconds before the same item can be used again (reduced by CooldownReduction); null = no cooldown
+#if NET9_0
+        [TsOptional]
+#endif
+        public float? Cooldown { get; set; }
+        // Energy spent per use; null = free
+#if NET9_0
+        [TsOptional]
+#endif
+        public float? EnergyConsume { get; set; }
 #if NET9_0
         [TsOptional]
 #endif

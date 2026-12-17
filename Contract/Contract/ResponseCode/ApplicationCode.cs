@@ -262,6 +262,7 @@
             public static string InvalidRequiredMaterialsSelfCrafted = Format("invalid-required-materials-self-crafted");
             public static string InvalidUpgradeConfig = Format("invalid-upgrade-config");
             public static string InvalidCooldown = Format("invalid-cooldown");
+            public static string InvalidEnergyConsume = Format("invalid-energy-consume");
         }
 
         public static class DefinitionComponentFactoryCode
