@@ -25,6 +25,9 @@
             // Load Session Handler
             public static string LoadSessionUnauthorizedPlayer = Format("load-session-unauthorized-player");
 
+            // Resync Session Handler
+            public static string ResyncSessionNotLoaded = Format("resync-session-not-loaded");
+
             // Create Session Handler
             public static string CreateSessionRoomInvalid = Format("create-session-room-invalid");
             public static string CreateSessionAppearanceInvalid = Format("create-session-appearance-invalid");
