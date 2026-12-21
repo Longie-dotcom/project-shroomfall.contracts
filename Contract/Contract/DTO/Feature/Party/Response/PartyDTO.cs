@@ -32,7 +32,9 @@ namespace Contract.DTO.Feature.Party.Response
     public class PartyMemberDTO
     {
         public string UserID { get; set; } = string.Empty;
+        public string PlayerName { get; set; } = string.Empty;
         public string PlayerInstanceID { get; set; } = string.Empty;
+        public string EntityDefinitionID { get; set; } = string.Empty;
         public int Level { get; set; }
         public bool IsOnline { get; set; }
         public bool IsDowned { get; set; }
