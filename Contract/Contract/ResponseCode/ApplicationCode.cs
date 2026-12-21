@@ -223,6 +223,7 @@
             // Register Handler
             public static string RegisterEmailRequired = Format("register-email-required");
             public static string RegisterEmailAlreadyExists = Format("register-email-already-exists");
+            public static string NameAlreadyExists = Format("name-already-exists");
 
             // Google Auth Handler
             public static string GoogleAuthValidationFailed = Format("gooogle-auth-validation-failed");
