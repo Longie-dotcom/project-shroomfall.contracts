@@ -20,5 +20,6 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
 #endif
         public DateTime? BirthDate { get; set; }
         public Gender Gender { get; set; }
+        public TutorialStep TutorialStep { get; set; }
     }
 }
