@@ -129,6 +129,14 @@
             public static string EnterHubSessionNotFound = Format("enter-hub-session-not-found");
             public static string EnterHubPlayerInstanceNotFound = Format("enter-hub-player-instance-not-found");
 
+            // Tutorial Handlers
+            public static string TutorialSessionNotFound = Format("tutorial-session-not-found");
+            public static string TutorialPlayerInstanceNotFound = Format("tutorial-player-instance-not-found");
+            public static string TutorialOwnershipMissing = Format("tutorial-ownership-missing");
+            public static string TutorialStepInvalid = Format("tutorial-step-invalid");
+            public static string TutorialNotOnBoat = Format("tutorial-not-on-boat");
+            public static string TutorialEnemiesRemaining = Format("tutorial-enemies-remaining");
+
             // Move Handler
             public static string MoveSessionNotFound = Format("move-session-not-found");
             public static string MovePlayerInstanceNotFound = Format("move-player-instance-not-found");
