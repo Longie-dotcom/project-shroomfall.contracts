@@ -25,6 +25,7 @@ namespace Contract.DTO.Feature.Connection.Response
         public AppearanceInstanceDTO PlayerAppearance { get; set; } = new AppearanceInstanceDTO();
         public string PlayerName { get; set; } = string.Empty;
         public string PlayerDefinitionID { get; set; } = string.Empty;
+        public int CurrentLevel { get; set; }
 #if NET9_0
         [TsOptional]
 #endif
