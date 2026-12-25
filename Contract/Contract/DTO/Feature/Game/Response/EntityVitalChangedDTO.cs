@@ -14,5 +14,10 @@ namespace Contract.DTO.Feature.Game.Response
         public AttributeType AttributeType { get; set; }
         public float NewValue { get; set; }
         public VitalChangeReason VitalChangeReason { get; set; }
+        public float Amount { get; set; } // how much really changed (no overkill or overheal); 0 for a level-up or respawn refill
+#if NET9_0
+        [TsOptional]
+#endif
+        public AttributeType? DamageType { get; set; } // e.g. FireDamage; only set on hits
     }
 }
