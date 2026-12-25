@@ -194,6 +194,10 @@
             public static string DestroyWorldObjectTargetNotFound = Format("destroy-world-object-target-not-found");
             public static string DestroyWorldObjectNotPersonalRoom = Format("destroy-world-object-not-personal-room");
             public static string DestroyWorldObjectNotPickable = Format("destroy-world-object-not-pickable");
+
+            // Fetch Top Players Handler
+            public static string FetchTopPlayersCountInvalid = Format("fetch-top-players-count-invalid");
+            public static string FetchTopPlayersClassInvalid = Format("fetch-top-players-class-invalid");
         }
 
         public static class QuestHandlerCode

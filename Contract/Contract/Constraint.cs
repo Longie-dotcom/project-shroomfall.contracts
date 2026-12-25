@@ -27,6 +27,7 @@ namespace Contract
         public const int MAX_APPEARANCE_LAYER_ID_LENGTH = 64; // ids come from the client catalog, so only their size is checked
         public const float SELL_PRICE_REDUCTION = 0.05f; // player gets 5% less than the buy price when selling
         public const int MAX_ACTIVE_QUESTS = 3;
+        public const int MAX_TOP_PLAYERS = 10; // most entries one leaderboard query returns
 
         // Item quality scales every effect an item applies (weapon damage, equipment stats, consumables)
         public static float QualityMultiplier(Enum.MetaDomain.Item.ItemQuality quality)
