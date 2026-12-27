@@ -17,5 +17,6 @@ namespace Contract.Enum.EntityDomain
         SHOOT = 4,
         NONE = 5,
         CAST = 6,
+        DEAD = 7,
     }
 }
