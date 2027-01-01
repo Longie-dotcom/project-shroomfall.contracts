@@ -16,6 +16,7 @@ namespace Contract.DTO.Abstraction
     [JsonDerivedType(typeof(CharacteristicDefinitionDTO), typeDiscriminator: "CharacteristicDefinitionDTO")]
     [JsonDerivedType(typeof(InventoryDefinitionDTO), typeDiscriminator: "InventoryDefinitionDTO")]
     [JsonDerivedType(typeof(LifetimeDefinitionDTO), typeDiscriminator: "LifetimeDefinitionDTO")]
+    [JsonDerivedType(typeof(PlantDefinitionDTO), typeDiscriminator: "PlantDefinitionDTO")]
     [JsonDerivedType(typeof(ProjectileDefinitionDTO), typeDiscriminator: "ProjectileDefinitionDTO")]
     [JsonDerivedType(typeof(TriggeredEffectDefinitionDTO), typeDiscriminator: "TriggeredEffectDefinitionDTO")]
 #endif

@@ -26,6 +26,7 @@ namespace Contract.DTO.Messaging
         public List<CharacteristicDefinitionDTO> Characteristics { get; set; } = new List<CharacteristicDefinitionDTO>();
         public List<InventoryDefinitionDTO> Inventories { get; set; } = new List<InventoryDefinitionDTO>();
         public List<LifetimeDefinitionDTO> Lifetimes { get; set; } = new List<LifetimeDefinitionDTO>();
+        public List<PlantDefinitionDTO> Plants { get; set; } = new List<PlantDefinitionDTO>();
         public List<ProjectileDefinitionDTO> Projectiles { get; set; } = new List<ProjectileDefinitionDTO>();
         public List<TriggeredEffectDefinitionDTO> TriggeredEffects { get; set; } = new List<TriggeredEffectDefinitionDTO>();
         public List<EntityDefinitionDTO> Entities { get; set; } = new List<EntityDefinitionDTO>();
@@ -37,6 +38,7 @@ namespace Contract.DTO.Messaging
         public List<RunDefinitionDTO> Runs { get; set; } = new List<RunDefinitionDTO>();
         public List<RunLevelDTO> RunLevels { get; set; } = new List<RunLevelDTO>();
 
+        public List<DailyRewardDefinitionDTO> DailyRewards { get; set; } = new List<DailyRewardDefinitionDTO>();
         public List<LocaleDTO> Locales { get; set; } = new List<LocaleDTO>();
     }
 }

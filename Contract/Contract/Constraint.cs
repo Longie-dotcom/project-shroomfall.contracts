@@ -23,22 +23,18 @@ namespace Contract
         public const int ITEM_DEDUCTED_VALUE = 1;
         public const float CRITICAL_DAMAGE_VALUE = 1.95f; // Add 95% current damage
         public const float LOCK_ACTION_DURATION = 0.2f;
+        public const float PREFERRED_DISTANCE_MARGIN = 0.5f; // slack around an AI's preferred distance, so it doesn't jitter
         public const int DEFAULT_ECONOMY = 0;
+        public const int MAX_PLAYER_NAME_LENGTH = 20;
         public const int MAX_APPEARANCE_LAYER_ID_LENGTH = 64; // ids come from the client catalog, so only their size is checked
-        public const float SELL_PRICE_REDUCTION = 0.05f; // player gets 5% less than the buy price when selling
         public const int MAX_ACTIVE_QUESTS = 3;
+        public const string DELIVERY_ROOM_DEFINITION_ID = "grocery"; // delivery quests are handed in at the Old Man's shop
         public const int MAX_TOP_PLAYERS = 10; // most entries one leaderboard query returns
 
-        // Item quality scales every effect an item applies (weapon damage, equipment stats, consumables)
-        public static float QualityMultiplier(Enum.MetaDomain.Item.ItemQuality quality)
-        {
-            switch (quality)
-            {
-                case Enum.MetaDomain.Item.ItemQuality.Medium: return 1.2f;
-                case Enum.MetaDomain.Item.ItemQuality.High: return 1.5f;
-                default: return 1f;
-            }
-        }
+        // Home storage chest: every upgrade is paid in diamonds and adds the same number of slots
+        public const int STORAGE_BASE_SLOTS = 12;
+        public const int STORAGE_SLOTS_PER_LEVEL = 12;
+        public static readonly int[] STORAGE_UPGRADE_DIAMOND_PRICES = { 50, 100, 200, 400 }; // price of level 1, 2, ...
 
         public const float DROP_ITEM_OFFSET = 1.5f; // distance from the player a dropped item lands, so it isn't re-picked instantly
 
@@ -69,7 +65,7 @@ namespace Contract
 
         // Reconnect constraints
         public static readonly int[] RECONNECT_RETRY_SECONDS = { 0, 2, 10, 30 }; // client automatic reconnect delays, 42 s in total
-        public const int SESSION_UNLOAD_GRACE_SECONDS = 60; // server keeps a dropped player loaded this long; must exceed the sum of RECONNECT_RETRY_SECONDS
+        public const int CHARACTER_UNLOAD_GRACE_SECONDS = 60; // server keeps a dropped player loaded this long; must exceed the sum of RECONNECT_RETRY_SECONDS
 
         // Chat constraints
         public const int CHAT_HISTORY_LIMIT = 50; // oldest message is dropped past this

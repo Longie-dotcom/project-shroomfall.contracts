@@ -1,4 +1,4 @@
-﻿using Contract.Attributes;
+﻿using Contract.Common;
 using Contract.DTO.Abstraction;
 using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Item;
@@ -35,6 +35,5 @@ namespace Contract.DTO.Definition.EntityDomain.Component
         public Guid? ID { get; set; }
         public string DefinitionID { get; set; } = string.Empty;
         public int Amount { get; set; }
-        public ItemQuality Quality { get; set; }
     }
 }

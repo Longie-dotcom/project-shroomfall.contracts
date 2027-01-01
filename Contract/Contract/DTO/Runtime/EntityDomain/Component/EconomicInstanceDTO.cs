@@ -11,5 +11,6 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
     public class EconomicInstanceDTO : ComponentInstanceDTO
     {
         public int CurrentMoney { get; set; }
+        public int CurrentDiamond { get; set; }
     }
 }

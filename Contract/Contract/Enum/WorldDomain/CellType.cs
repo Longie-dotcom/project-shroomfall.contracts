@@ -11,6 +11,7 @@ namespace Contract.Enum.WorldDomain
     {
         Walkable,
         NonWalkable,
-        Exit // walkable; a team room exit
+        Exit, // walkable; a team room exit
+        Soil // walkable; the only cells seeds can be planted on
     }
 }

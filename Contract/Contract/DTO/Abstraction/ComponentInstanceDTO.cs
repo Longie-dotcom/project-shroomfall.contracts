@@ -20,6 +20,7 @@ namespace Contract.DTO.Abstraction
     [JsonDerivedType(typeof(InventoryInstanceDTO), typeDiscriminator: "InventoryInstanceDTO")]
     [JsonDerivedType(typeof(LifetimeInstanceDTO), typeDiscriminator: "LifetimeInstanceDTO")]
     [JsonDerivedType(typeof(OwnershipInstanceDTO), typeDiscriminator: "OwnershipInstanceDTO")]
+    [JsonDerivedType(typeof(PlantInstanceDTO), typeDiscriminator: "PlantInstanceDTO")]
     [JsonDerivedType(typeof(ProjectileInstanceDTO), typeDiscriminator: "ProjectileInstanceDTO")]
     [JsonDerivedType(typeof(QuestProgressInstanceDTO), typeDiscriminator: "QuestProgressInstanceDTO")]
     [JsonDerivedType(typeof(TransformInstanceDTO), typeDiscriminator: "TransformInstanceDTO")]

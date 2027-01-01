@@ -11,15 +11,15 @@ namespace Contract.DTO.Feature.Connection.Response
 #if NET9_0
     [ExportTsInterface(OutputDir = "dto/feature/connection/response")]
 #endif
-    public class ExistedSessionDTO
+    public class ExistedCharacterDTO
     {
-        public List<ExistedSessionEntryDTO> Sessions { get; set; } = new List<ExistedSessionEntryDTO>();
+        public List<ExistedCharacterEntryDTO> Characters { get; set; } = new List<ExistedCharacterEntryDTO>();
     }
 
 #if NET9_0
     [ExportTsInterface(OutputDir = "dto/feature/connection/response")]
 #endif
-    public class ExistedSessionEntryDTO
+    public class ExistedCharacterEntryDTO
     {
         public string PlayerInstanceID { get; set; } = string.Empty;
         public AppearanceInstanceDTO PlayerAppearance { get; set; } = new AppearanceInstanceDTO();

@@ -18,5 +18,6 @@ namespace Contract.Enum.EntityDomain
         NONE = 5,
         CAST = 6,
         DEAD = 7,
+        WINDUP = 8, // warning before an AI attack; the client flashes it, so it needs no animation
     }
 }

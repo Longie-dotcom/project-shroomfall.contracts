@@ -1,4 +1,4 @@
-﻿using Contract.Attributes;
+﻿using Contract.Common;
 using Contract.DTO.Abstraction;
 using Contract.Enum.EntityDomain;
 using System.Collections.Generic;

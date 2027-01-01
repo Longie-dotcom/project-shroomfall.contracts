@@ -72,6 +72,15 @@
             public static string ExpiryInvalid = Format("expiry-invalid");
         }
 
+        public static class DailyRewardDefinitionCode
+        {
+            private static string Format(string problem) => Code("daily-reward-definition", problem);
+
+            public static string DayInvalid = Format("day-invalid");
+            public static string AmountInvalid = Format("amount-invalid");
+            public static string RewardEmpty = Format("reward-empty");
+        }
+
         public static class UserTransactionCode
         {
             private static string Format(string problem) => Code("user-transaction", problem);

@@ -1,5 +1,4 @@
-﻿using Contract.Attributes;
-using Contract.Common;
+﻿using Contract.Common;
 using Contract.DTO.Abstraction;
 using Contract.Enum.EntityDomain;
 

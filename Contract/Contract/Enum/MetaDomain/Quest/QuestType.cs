@@ -3,7 +3,7 @@
     public enum QuestType
     {
         Identification = 0,
-        Categorizing = 1,
-        Shooting = 2
+        Delivery = 1,
+        Expedition = 2
     }
 }

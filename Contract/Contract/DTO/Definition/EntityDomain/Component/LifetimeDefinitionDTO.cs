@@ -1,4 +1,4 @@
-﻿using Contract.Attributes;
+﻿using Contract.Common;
 using Contract.DTO.Abstraction;
 using Contract.Enum.EntityDomain;
 #if NET9_0

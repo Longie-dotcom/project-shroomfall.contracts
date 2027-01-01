@@ -27,11 +27,11 @@ namespace Contract.DTO.Runtime.MetaDomain
 #if NET9_0
         [TsOptional]
 #endif
-        public CategorizingQuestConfig? CategorizingConfig { get; set; }
+        public DeliveryQuestConfig? DeliveryConfig { get; set; }
 #if NET9_0
         [TsOptional]
 #endif
-        public ShootingQuestConfig? ShootingConfig { get; set; }
+        public ExpeditionQuestConfig? ExpeditionConfig { get; set; }
     }
 
     #region Identification Config
@@ -46,67 +46,38 @@ namespace Contract.DTO.Runtime.MetaDomain
     }
     #endregion
 
-    #region Categorizing Config
+    #region Delivery Config
 #if NET9_0
     [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
 #endif
-    public class CategorizingQuestConfig
+    public class DeliveryQuestConfig
     {
         public LocaleQuestDTO Description { get; set; } = new LocaleQuestDTO();
-        public List<CategorizingCategoryConfigDTO> Categories { get; set; } = new List<CategorizingCategoryConfigDTO>();
-        public List<CategorizingItemConfigDTO> Items { get; set; } = new List<CategorizingItemConfigDTO>();
+        public List<DeliveryItemConfigDTO> Items { get; set; } = new List<DeliveryItemConfigDTO>();
     }
 
 #if NET9_0
     [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
 #endif
-    public class CategorizingCategoryConfigDTO
+    public class DeliveryItemConfigDTO
     {
-        public string Id { get; set; } = string.Empty;
-        public LocaleQuestDTO CategoryName { get; set; } = new LocaleQuestDTO();
-    }
-
-#if NET9_0
-    [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
-#endif
-    public class CategorizingItemConfigDTO
-    {
-        public string Id { get; set; } = string.Empty;
-        public string MushroomDefinitionId { get; set; } = string.Empty;
-        public string CorrectCategoryId { get; set; } = string.Empty;
+        public string ItemDefinitionId { get; set; } = string.Empty;
+        public int Quantity { get; set; }
     }
     #endregion
 
-    #region Shooting Config
+    #region Expedition Config
+    // Clear RequiredLevelCount levels between MinLevel and MaxLevel within one run
 #if NET9_0
     [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
 #endif
-    public class ShootingQuestConfig
+    public class ExpeditionQuestConfig
     {
         public LocaleQuestDTO Description { get; set; } = new LocaleQuestDTO();
-        public List<ShootingMushroomConfigDTO> Mushrooms { get; set; } = new List<ShootingMushroomConfigDTO>();
-        public List<ShootingQuestionConfigDTO> Questions { get; set; } = new List<ShootingQuestionConfigDTO>();
-    }
-
-#if NET9_0
-    [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
-#endif
-    public class ShootingMushroomConfigDTO
-    {
-        public string MushroomDefinitionId { get; set; } = string.Empty;
-        public int SpawnCount { get; set; }
-        public float MovementSpeed { get; set; }
-    }
-
-#if NET9_0
-    [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
-#endif
-    public class ShootingQuestionConfigDTO
-    {
-        public string Id { get; set; } = string.Empty;
-        public LocaleQuestDTO Question { get; set; } = new LocaleQuestDTO();
-        public string CorrectMushroomDefinitionId { get; set; } = string.Empty;
-        public int TimeLimitSeconds { get; set; }
+        public int MinLevel { get; set; }
+        public int MaxLevel { get; set; }
+        public int RequiredLevelCount { get; set; }
+        public bool NobodyDowned { get; set; } // a level where any teammate went down restarts the count
     }
     #endregion
 

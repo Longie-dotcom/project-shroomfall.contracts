@@ -106,6 +106,13 @@
             public static string DuplicateLifetimeComponent = Format("duplicate-lifetime-component");
         }
 
+        public static class PlantCacheCode
+        {
+            private static string Format(string problem) => Code("plant-cache", problem);
+
+            public static string DuplicatePlantComponent = Format("duplicate-plant-component");
+        }
+
         public static class ProjectileCacheCode
         {
             private static string Format(string problem) => Code("projectile-cache", problem);

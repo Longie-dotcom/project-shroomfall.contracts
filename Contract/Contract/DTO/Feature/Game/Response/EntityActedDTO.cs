@@ -16,5 +16,6 @@ namespace Contract.DTO.Feature.Game.Response
         public EntityDirection Direction { get; set; }
         public EntityAction Action { get; set; }
         public string? UsedItemDefinitionID { get; set; } = string.Empty;
+        public float? BeamReach { get; set; } // lasers only
     }
 }

@@ -1,4 +1,4 @@
-﻿#if NET9_0 
+#if NET9_0
 using TypeGen.Core.TypeAnnotations;
 #endif
 
@@ -7,10 +7,11 @@ namespace Contract.Enum.MetaDomain.Item
 #if NET9_0
     [ExportTsEnum(OutputDir = "enum/meta-domain/item")]
 #endif
-    public enum ItemQuality
+    public enum StorageAction
     {
-        Low,
-        Medium,
-        High
+        View,
+        Deposit,
+        Withdraw,
+        Upgrade
     }
 }

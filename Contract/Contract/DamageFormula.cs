@@ -8,18 +8,14 @@ namespace Contract
         public static float Raw(
             float power,
             EffectType effectType,
-            float effectValue,
-            float qualityMultiplier)
+            float effectValue)
         {
-            float value = effectType switch
+            return effectType switch
             {
                 EffectType.Flat => power + effectValue,
                 EffectType.Percentage => power * (1 + effectValue),
                 _ => power
             };
-
-            // Item quality scales the whole hit/heal, not just the effect's bonus part
-            return value * qualityMultiplier;
         }
 
         // Penetration can only bring resistance down to 0; resistance already below 0 (weakness) adds damage

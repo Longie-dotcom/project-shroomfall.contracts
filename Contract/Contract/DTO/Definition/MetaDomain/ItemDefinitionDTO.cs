@@ -17,6 +17,7 @@ namespace Contract.DTO.Definition.MetaDomain
         public string Id { get; set; } = string.Empty;
         public ItemType Type { get; set; }
         public ItemCategory Category { get; set; }
+        public CraftType CraftType { get; set; }
 #if NET9_0
         [TsOptional]
 #endif
@@ -68,10 +69,6 @@ namespace Contract.DTO.Definition.MetaDomain
         [TsOptional]
 #endif
         public TradingConfigDTO? TradingConfig { get; set; }
-#if NET9_0
-        [TsOptional]
-#endif
-        public UpgradeConfigDTO? UpgradeConfig { get; set; }
 
         public CostConfigDTO CostConfig { get; set; } = new CostConfigDTO();
 
@@ -121,6 +118,30 @@ namespace Contract.DTO.Definition.MetaDomain
     public class RangedConfigDTO
     {
         public string EntityDefinitionID { get; set; } = string.Empty;
+        // Projectiles per volley; null = 1
+#if NET9_0
+        [TsOptional]
+#endif
+        public int? ProjectileCount { get; set; }
+        // Total arc of a volley in degrees; 360 = ring
+#if NET9_0
+        [TsOptional]
+#endif
+        public float? SpreadAngle { get; set; }
+        // Volleys per use; null = 1
+#if NET9_0
+        [TsOptional]
+#endif
+        public int? BurstCount { get; set; }
+#if NET9_0
+        [TsOptional]
+#endif
+        public float? BurstInterval { get; set; }
+        // Degrees added per volley (spirals)
+#if NET9_0
+        [TsOptional]
+#endif
+        public float? BurstRotation { get; set; }
     }
 
 #if NET9_0
@@ -129,6 +150,18 @@ namespace Contract.DTO.Definition.MetaDomain
     public class MeleeConfigDTO
     {
         public string EntityDefinitionID { get; set; } = string.Empty;
+        // How far the user jumps toward the target before striking; null = strikes on the spot
+#if NET9_0
+        [TsOptional]
+#endif
+        public float? LeapDistance { get; set; }
+        // Applied to the attacker when a strike hits someone (e.g. rage)
+        public List<string> OnHitEffectDefinitionIDs { get; set; } = new List<string>();
+        // How often those effects add up; null = 1
+#if NET9_0
+        [TsOptional]
+#endif
+        public int? OnHitMaxStacks { get; set; }
     }
 
 #if NET9_0
@@ -136,26 +169,11 @@ namespace Contract.DTO.Definition.MetaDomain
 #endif
     public class TradingConfigDTO
     {
-        public int Price { get; set; }
-    }
-
-#if NET9_0
-    [ExportTsInterface(OutputDir = "dto/definition/meta-domain")]
-#endif
-    public class UpgradeConfigDTO
-    {
-        // One step per quality jump; a missing step means the item can't be upgraded from that quality
-        public List<UpgradeStepDTO> Steps { get; set; } = new List<UpgradeStepDTO>();
-    }
-
-#if NET9_0
-    [ExportTsInterface(OutputDir = "dto/definition/meta-domain")]
-#endif
-    public class UpgradeStepDTO
-    {
-        public ItemQuality From { get; set; }
-        public int Price { get; set; }
-        public List<RequiredMaterialDTO> Materials { get; set; } = new List<RequiredMaterialDTO>();
+        // What one unit costs and pays; 0 = that currency isn't used. No buy price = the shop doesn't sell it
+        public int BuyMoney { get; set; }
+        public int BuyDiamond { get; set; }
+        public int SellMoney { get; set; }
+        public int SellDiamond { get; set; }
     }
 
 #if NET9_0

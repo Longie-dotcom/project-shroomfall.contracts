@@ -10,5 +10,6 @@ namespace Contract.DTO.Feature.Game.Response
     public class EconomicUpdateDTO
     {
         public int CurrentMoney { get; set; }
+        public int CurrentDiamond { get; set; }
     }
 }

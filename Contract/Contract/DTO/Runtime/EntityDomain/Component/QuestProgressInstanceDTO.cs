@@ -30,6 +30,10 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
         [TsOptional]
 #endif
         public IdentificationProgressDTO? IdentificationProgress { get; set; }
+#if NET9_0
+        [TsOptional]
+#endif
+        public ExpeditionProgressDTO? ExpeditionProgress { get; set; }
     }
 
 #if NET9_0
@@ -40,5 +44,14 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
         public int CorrectDefeatCount { get; set; }
         public int RequiredDefeatCount { get; set; }
         public float Percentage => RequiredDefeatCount <= 0 ? 0f : Math.Min(100f, (float)CorrectDefeatCount / RequiredDefeatCount * 100f);
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/runtime/entity-domain/component")]
+#endif
+    public class ExpeditionProgressDTO
+    {
+        public int ClearedLevelCount { get; set; }
+        public int RequiredLevelCount { get; set; }
     }
 }

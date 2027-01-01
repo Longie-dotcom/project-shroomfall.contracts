@@ -18,19 +18,19 @@
         {
             private static string Format(string problem) => Code("connection-handler", problem);
 
-            // Unload Session Handler
-            public static string UnloadSessionPlayerInstanceNotFound = Format("unload-session-player-instance-not-found");
-            public static string UnloadSessionTransformMissing = Format("unload-session-transform-missing");
+            // Unload Character Handler
+            public static string UnloadCharacterPlayerInstanceNotFound = Format("unload-character-player-instance-not-found");
+            public static string UnloadCharacterTransformMissing = Format("unload-character-transform-missing");
             
-            // Load Session Handler
-            public static string LoadSessionUnauthorizedPlayer = Format("load-session-unauthorized-player");
+            // Load Character Handler
+            public static string LoadCharacterUnauthorizedPlayer = Format("load-character-unauthorized-player");
 
-            // Resync Session Handler
-            public static string ResyncSessionNotLoaded = Format("resync-session-not-loaded");
+            // Resync Character Handler
+            public static string ResyncCharacterNotLoaded = Format("resync-character-not-loaded");
 
-            // Create Session Handler
-            public static string CreateSessionRoomInvalid = Format("create-session-room-invalid");
-            public static string CreateSessionAppearanceInvalid = Format("create-session-appearance-invalid");
+            // Create Character Handler
+            public static string CreateCharacterRoomInvalid = Format("create-character-room-invalid");
+            public static string CreateCharacterAppearanceInvalid = Format("create-character-appearance-invalid");
         }
 
         public static class DesignHandlerCode
@@ -45,6 +45,10 @@
 
             // Currency Bundle Definition Handlers
             public static string CurrencyBundleDefinitionNotFound = Format("currency-bundle-definition-not-found");
+
+            // Daily Reward Definition Handlers
+            public static string DailyRewardDefinitionNotFound = Format("daily-reward-definition-not-found");
+            public static string DailyRewardItemNotFound = Format("daily-reward-item-not-found");
 
             // Import Effect Definitions Handler
             public static string EffectFilePayloadEmpty = Format("effect-file-payload-empty");
@@ -179,9 +183,18 @@
             public static string SellItemSessionNotFound = Format("sell-item-session-not-found");
             public static string SellItemPlayerInstanceNotFound = Format("sell-item-player-instance-not-found");
 
-            // Upgrade Item Handler
-            public static string UpgradeItemSessionNotFound = Format("upgrade-item-session-not-found");
-            public static string UpgradeItemPlayerInstanceNotFound = Format("upgrade-item-player-instance-not-found");
+            // Storage Handler
+            public static string UseStorageSessionNotFound = Format("use-storage-session-not-found");
+            public static string UseStoragePlayerInstanceNotFound = Format("use-storage-player-instance-not-found");
+
+            // Daily Reward Handlers
+            public static string ClaimDailyRewardSessionNotFound = Format("claim-daily-reward-session-not-found");
+            public static string ClaimDailyRewardPlayerInstanceNotFound = Format("claim-daily-reward-player-instance-not-found");
+            public static string ClaimDailyRewardEconomicMissing = Format("claim-daily-reward-economic-missing");
+            public static string ClaimDailyRewardTransformMissing = Format("claim-daily-reward-transform-missing");
+            public static string ClaimDailyRewardItemNotFound = Format("claim-daily-reward-item-not-found");
+            public static string ClaimDailyRewardNotConfigured = Format("claim-daily-reward-not-configured");
+            public static string ClaimDailyRewardAlreadyClaimed = Format("claim-daily-reward-already-claimed");
 
             // Drop Item Handler
             public static string DropItemSessionNotFound = Format("drop-item-session-not-found");
@@ -194,6 +207,7 @@
             public static string DestroyWorldObjectTargetNotFound = Format("destroy-world-object-target-not-found");
             public static string DestroyWorldObjectNotPersonalRoom = Format("destroy-world-object-not-personal-room");
             public static string DestroyWorldObjectNotPickable = Format("destroy-world-object-not-pickable");
+            public static string DestroyWorldObjectPlantNotRipe = Format("destroy-world-object-plant-not-ripe");
 
             // Fetch Top Players Handler
             public static string FetchTopPlayersCountInvalid = Format("fetch-top-players-count-invalid");
@@ -204,10 +218,13 @@
         {
             private static string Format(string problem) => Code("quest-handler", problem);
 
-            // Submit Quest Result Handler
-            public static string PlayerInstanceIDNotFoundSubmit = Format("player-instance-id-not-found-submit");
-            public static string PlayerInstanceNotFoundSubmit = Format("player-instance-not-found-submit");
-            public static string CanNotSubmitQuest = Format("can-not-submit-quest");
+            // Create Quest Handler
+            public static string QuestConfigInvalid = Format("quest-config-invalid");
+
+            // Deliver Quest Handler
+            public static string PlayerInstanceIDNotFoundDeliver = Format("player-instance-id-not-found-deliver");
+            public static string PlayerInstanceNotFoundDeliver = Format("player-instance-not-found-deliver");
+            public static string CanNotDeliverQuest = Format("can-not-deliver-quest");
 
             // Gacha Reward Handler
             public static string PlayerInstanceIDNotFoundGacha = Format("player-instance-id-not-found-gacha");
@@ -280,9 +297,11 @@
             public static string InvalidRequiredMaterialsQuantity = Format("invalid-required-materials-quantity");
             public static string InvalidRequiredMaterialsDuplicated = Format("invalid-required-materials-duplicated");
             public static string InvalidRequiredMaterialsSelfCrafted = Format("invalid-required-materials-self-crafted");
-            public static string InvalidUpgradeConfig = Format("invalid-upgrade-config");
+            public static string InvalidTradingConfig = Format("invalid-trading-config");
             public static string InvalidCooldown = Format("invalid-cooldown");
             public static string InvalidEnergyConsume = Format("invalid-energy-consume");
+            public static string InvalidMeleeConfig = Format("invalid-melee-config");
+            public static string InvalidRangedConfig = Format("invalid-ranged-config");
         }
 
         public static class DefinitionComponentFactoryCode
@@ -290,6 +309,9 @@
             private static string Format(string problem) => Code("definition-component-factory", problem);
 
             public static string ComponentDTOMappingFailed = Format("component-dto-mapping-failed");
+            public static string InvalidAI = Format("invalid-ai");
+            public static string InvalidPlant = Format("invalid-plant");
+            public static string InvalidProjectile = Format("invalid-projectile");
         }
 
         // Entity Service
@@ -316,21 +338,31 @@
             public static string CraftMissingTransform = Format("craft-missing-transform");
             public static string CraftMissingInventory = Format("craft-missing-inventory");
             public static string CraftNotEnoughMaterials = Format("craft-not-enough-materials");
+            public static string CraftNotAtHome = Format("craft-not-at-home");
             public static string TradeItemDefinitionNotFound = Format("trade-item-definition-not-found");
             public static string TradeItemNotTradable = Format("trade-item-not-tradable");
             public static string TradeMissingEconomic = Format("trade-missing-economic");
             public static string BuyMissingTransform = Format("buy-missing-transform");
             public static string BuyNotEnoughMoney = Format("buy-not-enough-money");
+            public static string BuyNotEnoughDiamond = Format("buy-not-enough-diamond");
             public static string SellMissingInventory = Format("sell-missing-inventory");
             public static string SellItemNotFound = Format("sell-item-not-found");
             public static string SellItemEquipped = Format("sell-item-equipped");
-            public static string UpgradeMissingInventory = Format("upgrade-missing-inventory");
-            public static string UpgradeMissingTransform = Format("upgrade-missing-transform");
-            public static string UpgradeItemNotFound = Format("upgrade-item-not-found");
-            public static string UpgradeItemEquipped = Format("upgrade-item-equipped");
-            public static string UpgradeItemNotUpgradable = Format("upgrade-item-not-upgradable");
-            public static string UpgradeNotEnoughMaterials = Format("upgrade-not-enough-materials");
-            public static string UpgradeNotEnoughMoney = Format("upgrade-not-enough-money");
+        }
+
+        public static class StorageServiceCode
+        {
+            private static string Format(string problem) => Code("storage-service", problem);
+
+            public static string NotAtHome = Format("not-at-home");
+            public static string MissingComponent = Format("missing-component");
+            public static string ActionInvalid = Format("action-invalid");
+            public static string ItemNotFound = Format("item-not-found");
+            public static string ItemEquipped = Format("item-equipped");
+            public static string StorageFull = Format("storage-full");
+            public static string InventoryFull = Format("inventory-full");
+            public static string MaxLevelReached = Format("max-level-reached");
+            public static string NotEnoughDiamond = Format("not-enough-diamond");
         }
 
         // World Service
