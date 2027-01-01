@@ -4,7 +4,6 @@ option csharp_namespace = "Contract.Grpc.Currency";
 
 package currency;
 
-// Hosted by the game service, called by the management service after a payment is verified.
 service CurrencyService {
     rpc CreditCurrency (CreditCurrencyRequest)
         returns (CreditCurrencyResponse);
