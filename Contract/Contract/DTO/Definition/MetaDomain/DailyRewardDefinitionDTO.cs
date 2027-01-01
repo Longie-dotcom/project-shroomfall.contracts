@@ -11,13 +11,9 @@ namespace Contract.DTO.Definition.MetaDomain
 #endif
     public class DailyRewardDefinitionDTO
     {
-        // Position in the reward cycle, starting at 1; also the key
         public int Day { get; set; }
         public CurrencyType Currency { get; set; }
-        // 0 = no currency that day
         public int Amount { get; set; }
-
-        // Paid on top of the currency; null = no item that day
 #if NET9_0
         [TsOptional]
 #endif

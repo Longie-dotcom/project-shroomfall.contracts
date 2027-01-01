@@ -26,12 +26,10 @@ namespace Contract.DTO.Definition.MetaDomain
         [TsOptional]
 #endif
         public int? MaxDurability { get; set; }
-        // Seconds before the same item can be used again (reduced by CooldownReduction); null = no cooldown
 #if NET9_0
         [TsOptional]
 #endif
         public float? Cooldown { get; set; }
-        // Energy spent per use; null = free
 #if NET9_0
         [TsOptional]
 #endif
@@ -118,17 +116,14 @@ namespace Contract.DTO.Definition.MetaDomain
     public class RangedConfigDTO
     {
         public string EntityDefinitionID { get; set; } = string.Empty;
-        // Projectiles per volley; null = 1
 #if NET9_0
         [TsOptional]
 #endif
         public int? ProjectileCount { get; set; }
-        // Total arc of a volley in degrees; 360 = ring
 #if NET9_0
         [TsOptional]
 #endif
         public float? SpreadAngle { get; set; }
-        // Volleys per use; null = 1
 #if NET9_0
         [TsOptional]
 #endif
@@ -137,7 +132,6 @@ namespace Contract.DTO.Definition.MetaDomain
         [TsOptional]
 #endif
         public float? BurstInterval { get; set; }
-        // Degrees added per volley (spirals)
 #if NET9_0
         [TsOptional]
 #endif
@@ -150,14 +144,11 @@ namespace Contract.DTO.Definition.MetaDomain
     public class MeleeConfigDTO
     {
         public string EntityDefinitionID { get; set; } = string.Empty;
-        // How far the user jumps toward the target before striking; null = strikes on the spot
 #if NET9_0
         [TsOptional]
 #endif
         public float? LeapDistance { get; set; }
-        // Applied to the attacker when a strike hits someone (e.g. rage)
         public List<string> OnHitEffectDefinitionIDs { get; set; } = new List<string>();
-        // How often those effects add up; null = 1
 #if NET9_0
         [TsOptional]
 #endif
@@ -169,19 +160,10 @@ namespace Contract.DTO.Definition.MetaDomain
 #endif
     public class TradingConfigDTO
     {
-        // What one unit costs and pays; 0 = that currency isn't used. No buy price = the shop doesn't sell it
         public int BuyMoney { get; set; }
         public int BuyDiamond { get; set; }
         public int SellMoney { get; set; }
         public int SellDiamond { get; set; }
-    }
-
-#if NET9_0
-    [ExportTsInterface(OutputDir = "dto/definition/meta-domain")]
-#endif
-    public class CostConfigDTO
-    {
-        public ItemConsumptionMethod Method { get; set; }
     }
 
 #if NET9_0
@@ -192,5 +174,13 @@ namespace Contract.DTO.Definition.MetaDomain
         public string ItemDefinitionID { get; set; } = string.Empty;
         public string MaterialItemDefinitionID { get; set; } = string.Empty;
         public int Quantity { get; set; }
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/meta-domain")]
+#endif
+    public class CostConfigDTO
+    {
+        public ItemConsumptionMethod Method { get; set; }
     }
 }

@@ -12,6 +12,9 @@ namespace Contract
         public const int ACCESS_TOKEN_EXPIRY_MINUTES = 300;
         public const int REFRESH_TOKEN_EXPIRY_DAYS = 7;
 
+        // Payment rules
+        public const long MAX_ORDER_CODE = 9007199254740991; // highest order code payOS accepts
+
         // Default versioning
         public const string GLOBAL_DEFINITION_VERSION = "global_definition";
 
@@ -26,6 +29,8 @@ namespace Contract
         public const float PREFERRED_DISTANCE_MARGIN = 0.5f; // slack around an AI's preferred distance, so it doesn't jitter
         public const int DEFAULT_ECONOMY = 0;
         public const int MAX_PLAYER_NAME_LENGTH = 20;
+        public const int MAX_USER_NAME_LENGTH = 50; // account name, not the character name above; also the database column size
+        public const string DEFAULT_USER_NAME_PREFIX = "Shroomie-"; // new accounts get this plus 6 random digits
         public const int MAX_APPEARANCE_LAYER_ID_LENGTH = 64; // ids come from the client catalog, so only their size is checked
         public const int MAX_ACTIVE_QUESTS = 3;
         public const string DELIVERY_ROOM_DEFINITION_ID = "grocery"; // delivery quests are handed in at the Old Man's shop

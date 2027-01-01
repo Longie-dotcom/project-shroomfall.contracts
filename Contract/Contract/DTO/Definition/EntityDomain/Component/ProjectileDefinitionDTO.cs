@@ -17,10 +17,8 @@ namespace Contract.DTO.Definition.EntityDomain.Component
 
         public float Velocity { get; set; }
         public string? OnImpactSpawnEntityDefinitionID { get; set; }
-        // Homing: degrees per second it can turn toward its target; 0 = flies straight
         public float TurnRate { get; set; }
         public float HomingRadius { get; set; }
-        // Set = a laser instead of a flying projectile; it lasts for the entity's lifetime
 #if NET9_0
         [TsOptional]
 #endif
@@ -34,9 +32,7 @@ namespace Contract.DTO.Definition.EntityDomain.Component
     {
         public float Length { get; set; }
         public float Width { get; set; }
-        // Thin warning line without damage, part of the lifetime
         public float WarmupSeconds { get; set; }
-        // Seconds between hits on the same target
         public float HitInterval { get; set; }
     }
 }
