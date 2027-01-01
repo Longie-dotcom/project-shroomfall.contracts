@@ -1,4 +1,6 @@
-﻿namespace ResponseCode
+﻿using Contract.Shared;
+
+namespace ResponseCode
 {
     public class InfrastructureCode
     {
@@ -55,12 +57,6 @@
         #endregion
 
         #region Background
-        public static class WorldLoopServiceCode
-        {
-            private static string Format(string problem) => Code("world-loop-service", problem);
-
-            public static string UnhandleException = Format("unhandle-exception");
-        }
         #endregion
 
         #region Cache
@@ -146,7 +142,6 @@
             private static string Format(string problem) => Code("cache-provider", problem);
 
             public static string LoadFailed = Format("load-all-failed");
-            public static string LoadSuccess = Format("load-all-success");
         }
         #endregion
 
@@ -154,26 +149,6 @@
         #endregion
 
         #region Realtime
-        public static class ConnectionManagerCode
-        {
-            private static string Format(string problem) => Code("connection-manager", problem);
-
-            public static string ConnectionReplaced = Format("connection-replaced");
-            public static string ConnectionNotFound = Format("connection-not-found");
-            public static string ConnectionMismatch = Format("connection-mismatch");
-            public static string ConnectionAdded = Format("connection-added");
-            public static string ConnectionRemoved = Format("connection-removed");
-        }
-
-        public static class SessionManagerCode
-        {
-            private static string Format(string problem) => Code("session-manager", problem);
-
-            public static string SessionCreated = Format("session-created");
-            public static string SessionOverwritten = Format("session-overwritten");
-            public static string SessionRemoved = Format("session-removed");
-        }
-
         public static class HubContextValidatorCode
         {
             private static string Format(string problem) => Code("hub-context-validator", problem);

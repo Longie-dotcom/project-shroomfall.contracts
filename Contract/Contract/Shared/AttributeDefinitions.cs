@@ -1,7 +1,7 @@
 ﻿using Contract.Enum.MetaDomain.Effect;
 using System.Collections.Generic;
 
-namespace Contract
+namespace Contract.Shared
 {
     public static class AttributeLocalizationKeys
     {

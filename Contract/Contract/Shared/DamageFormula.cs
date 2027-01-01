@@ -1,7 +1,7 @@
 using Contract.Enum.MetaDomain.Effect;
 using System;
 
-namespace Contract
+namespace Contract.Shared
 {
     public static class DamageFormula
     {

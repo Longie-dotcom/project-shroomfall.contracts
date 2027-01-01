@@ -1,7 +1,7 @@
-﻿using Contract.Common;
-using Contract.DTO.Abstraction;
+﻿using Contract.DTO.Abstraction;
 using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Effect;
+using Contract.Shared;
 using System;
 using System.Collections.Generic;
 #if NET9_0

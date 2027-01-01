@@ -1,4 +1,6 @@
-﻿namespace ResponseCode
+﻿using Contract.Shared;
+
+namespace ResponseCode
 {
     public class APICode
     {

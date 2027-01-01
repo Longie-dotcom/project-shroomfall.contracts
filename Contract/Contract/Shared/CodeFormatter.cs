@@ -1,4 +1,4 @@
-﻿namespace ResponseCode
+﻿namespace Contract.Shared
 {
     public static class CodeFormatter
     {

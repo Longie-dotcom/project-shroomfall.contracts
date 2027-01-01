@@ -1,4 +1,6 @@
-﻿namespace ResponseCode
+﻿using Contract.Shared;
+
+namespace ResponseCode
 {
     public class ApplicationCode
     {
@@ -453,7 +455,6 @@
             public static string RunDefinitionNotFound = Format("run-definition-not-found");
             public static string RunLevelNotFound = Format("run-level-not-found");
             public static string KickTargetInvalid = Format("kick-target-invalid");
-            public static string TickFailed = Format("tick-failed");
         }
 
         public static class ResidencyServiceCode
@@ -461,10 +462,8 @@
             private static string Format(string problem) => Code("residency-service", problem);
 
             public static string PlayerNotFoundInSystem = Format("player-not-found-in-system");
-            public static string RoomSnapshotPersistenceFailed = Format("room-snapshot-persistence-failed");
             public static string RoomSpatialNotFoundInRuntime = Format("room-spatial-not-found-in-runtime");
             public static string RoomInstanceNotFoundInPersistence = Format("room-instance-not-found-in-persistence");
-            public static string StateHeartbeatReport = Format("state-heartbeat-report");
         }
 
         public static class RoomMigrationServiceCode
@@ -475,16 +474,6 @@
             public static string RoomDefinitionNotFound = Format("room-definition-not-found");
             public static string PlayerSpawnRuleMissing = Format("player-spawn-rule-missing");
             public static string SpawnCellNotFound = Format("spawn-cell-not-found");
-        }
-
-        public static class WorldContextCode
-        {
-            private static string Format(string problem) => Code("world-context", problem);
-
-            public static string RoomLoaded = Format("room-loaded");
-            public static string UnloadTargetMissing = Format("unload-target-missing");
-            public static string RoomUnloading = Format("room-unloading");
-            public static string EntityRoomChanged = Format("entity-room-changed");
         }
         #endregion
     }

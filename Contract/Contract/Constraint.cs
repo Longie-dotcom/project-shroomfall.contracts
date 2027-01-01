@@ -61,7 +61,6 @@ namespace Contract
 
         // Ticking constraints
         public const float RESIDENCY_TICK_PER_SECOND = 1f;
-        public const float RESIDENCY_REPORT_PER_SECOND = 10f;
         public const int TICK_RATE = 60;
         public const float DELTA_TIME = 1f / TICK_RATE;
 

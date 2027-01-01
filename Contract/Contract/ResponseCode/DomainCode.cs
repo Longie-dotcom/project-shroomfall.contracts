@@ -1,4 +1,6 @@
-﻿namespace ResponseCode
+﻿using Contract.Shared;
+
+namespace ResponseCode
 {
     public class DomainCode
     {
@@ -128,15 +130,6 @@
             public static string RoomSpatialNotFoundOnEntityMoved = Format("room-spatial-not-found-on-entity-moved");
             public static string EntityInstanceNotFoundOnMoved = Format("entity-instance-not-found-on-moved");
             public static string EntityInstanceNotFoundOnRoomChanged = Format("entity-instance-not-found-on-room-changed");
-        }
-        #endregion
-
-        #region Shared
-        public static class CollisionShapeMapperCode
-        {
-            private static string Format(string problem) => Code("collision-shape-mapper", problem);
-
-            public static string InvalidShapeType = Format("invalid-shape-type");
         }
         #endregion
     }

@@ -1,6 +1,6 @@
-using Contract.Common;
 using Contract.DTO.Abstraction;
 using Contract.Enum.EntityDomain;
+using Contract.Shared;
 #if NET9_0
 using TypeGen.Core.TypeAnnotations;
 #endif
