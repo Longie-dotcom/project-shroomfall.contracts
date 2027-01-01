@@ -67,7 +67,6 @@ namespace Contract.DTO.Runtime.MetaDomain
     #endregion
 
     #region Expedition Config
-    // Clear RequiredLevelCount levels between MinLevel and MaxLevel within one run
 #if NET9_0
     [ExportTsInterface(OutputDir = "dto/runtime/meta-domain")]
 #endif
