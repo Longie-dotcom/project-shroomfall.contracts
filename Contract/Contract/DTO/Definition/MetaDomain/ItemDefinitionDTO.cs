@@ -68,9 +68,9 @@ namespace Contract.DTO.Definition.MetaDomain
 #endif
         public TradingConfigDTO? TradingConfig { get; set; }
 
-        public CostConfigDTO CostConfig { get; set; } = new CostConfigDTO();
-
         public List<RequiredMaterialDTO> RequiredMaterials { get; set; } = new List<RequiredMaterialDTO>();
+
+        public CostConfigDTO CostConfig { get; set; } = new CostConfigDTO();
     }
 
 #if NET9_0

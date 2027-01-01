@@ -2,6 +2,9 @@
 {
     public enum QuestProgressStatus
     {
-        InProgress, Completed, Failed, Rewarded
+        InProgress, 
+        Completed, 
+        Failed, 
+        Rewarded
     }
 }

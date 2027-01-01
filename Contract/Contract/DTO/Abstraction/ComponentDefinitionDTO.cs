@@ -18,6 +18,7 @@ namespace Contract.DTO.Abstraction
     [JsonDerivedType(typeof(LifetimeDefinitionDTO), typeDiscriminator: "LifetimeDefinitionDTO")]
     [JsonDerivedType(typeof(PlantDefinitionDTO), typeDiscriminator: "PlantDefinitionDTO")]
     [JsonDerivedType(typeof(ProjectileDefinitionDTO), typeDiscriminator: "ProjectileDefinitionDTO")]
+    [JsonDerivedType(typeof(StorageDefinitionDTO), typeDiscriminator: "StorageDefinitionDTO")]
     [JsonDerivedType(typeof(TriggeredEffectDefinitionDTO), typeDiscriminator: "TriggeredEffectDefinitionDTO")]
 #endif
     public class ComponentDefinitionDTO

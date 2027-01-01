@@ -12,13 +12,11 @@ namespace Contract.Enum.MetaDomain.Item
         Material,
         Consumable,
         Placeable,
-
         RangedWeapon,
         MeleeWeapon,
         ThrowableWeapon,
         HeavyWeapon,
         MagicWeapon,
-
         Equippable,
     }
 }

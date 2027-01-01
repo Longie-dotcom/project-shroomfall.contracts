@@ -9,6 +9,8 @@ namespace Contract.Enum.EntityDomain
 #endif
     public enum CollisionShapeType
     {
-        Point, Box, Circle
+        Point, 
+        Box, 
+        Circle
     }
 }

@@ -38,11 +38,6 @@ namespace Contract
         public const string DELIVERY_ROOM_DEFINITION_ID = "grocery"; // delivery quests are handed in at the Old Man's shop
         public const int MAX_TOP_PLAYERS = 10; // most entries one leaderboard query returns
 
-        // Home storage chest: every upgrade is paid in diamonds and adds the same number of slots
-        public const int STORAGE_BASE_SLOTS = 12;
-        public const int STORAGE_SLOTS_PER_LEVEL = 12;
-        public static readonly int[] STORAGE_UPGRADE_DIAMOND_PRICES = { 50, 100, 200, 400 }; // price of level 1, 2, ...
-
         public const float DROP_ITEM_OFFSET = 1.5f; // distance from the player a dropped item lands, so it isn't re-picked instantly
 
         // Player death rules

@@ -11,10 +11,8 @@ namespace Contract.Enum.EntityDomain
     {
         Player,
         Enemy,
-
         PlayerProjectile,
         EnemyProjectile,
-
         Collectible,
         Wall,
     }

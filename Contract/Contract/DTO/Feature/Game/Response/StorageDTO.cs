@@ -13,7 +13,6 @@ namespace Contract.DTO.Feature.Game.Response
     {
         public List<ItemInstanceDTO> Items { get; set; } = new List<ItemInstanceDTO>();
         public int SlotCount { get; set; }
-        // Diamonds for the next upgrade; null = fully upgraded
 #if NET9_0
         [TsOptional]
 #endif

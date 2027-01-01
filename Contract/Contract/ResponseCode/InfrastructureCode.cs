@@ -120,6 +120,13 @@
             public static string DuplicateProjectileComponent = Format("duplicate-projectile-component");
         }
 
+        public static class StorageCacheCode
+        {
+            private static string Format(string problem) => Code("storage-cache", problem);
+
+            public static string DuplicateStorageComponent = Format("duplicate-storage-component");
+        }
+
         public static class TriggeredEffectCacheCode
         {
             private static string Format(string problem) => Code("triggered-effect-cache", problem);

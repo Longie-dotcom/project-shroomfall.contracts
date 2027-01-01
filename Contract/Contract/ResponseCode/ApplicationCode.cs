@@ -313,6 +313,7 @@
             public static string InvalidAI = Format("invalid-ai");
             public static string InvalidPlant = Format("invalid-plant");
             public static string InvalidProjectile = Format("invalid-projectile");
+            public static string InvalidStorage = Format("invalid-storage");
         }
 
         // Entity Service

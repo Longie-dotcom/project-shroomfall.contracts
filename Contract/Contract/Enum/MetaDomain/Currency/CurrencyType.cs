@@ -10,6 +10,6 @@ namespace Contract.Enum.MetaDomain.Currency
     public enum CurrencyType
     {
         Coin,
-        Diamond // only from real-money bundles and daily rewards
+        Diamond
     }
 }

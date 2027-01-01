@@ -13,9 +13,7 @@ namespace Contract.DTO.Feature.Game.Response
     public class DailyRewardStatusDTO
     {
         public List<DailyRewardDefinitionDTO> Rewards { get; set; } = new List<DailyRewardDefinitionDTO>();
-        // The day the next claim pays (0 = no rewards are set up)
         public int NextDay { get; set; }
-        // One claim per account and UTC day
         public bool ClaimedToday { get; set; }
     }
 }

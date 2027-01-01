@@ -10,7 +10,6 @@ namespace Contract.DTO.Feature.Game.Response
     public class ItemCooldownStartedDTO
     {
         public string ItemInstanceID { get; set; } = string.Empty;
-        // Final seconds, CooldownReduction already applied
         public float Duration { get; set; }
     }
 }

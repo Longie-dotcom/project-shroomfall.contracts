@@ -10,8 +10,7 @@ namespace Contract.DTO.Feature.Connection.Command
 #endif
     public class CreateCharacterDTO
     {
-        // The start room, which decides the player class
-        public string RoomDefinitionID { get; set; } = string.Empty;
+        public string RoomDefinitionID { get; set; } = string.Empty; // The start room, which decides the player class
         public string PlayerName { get; set; } = string.Empty;
         public UpdatePlayerAppearanceDTO Appearance { get; set; } = new UpdatePlayerAppearanceDTO();
     }

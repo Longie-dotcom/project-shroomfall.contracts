@@ -11,10 +11,9 @@ namespace Contract.DTO.Feature.Game.Command
     public class UseStorageDTO
     {
         public StorageAction Action { get; set; }
-        // Only for Deposit and Withdraw
 #if NET9_0
         [TsOptional]
 #endif
-        public string? ItemInstanceID { get; set; }
+        public string? ItemInstanceID { get; set; } // Only for Deposit and Withdraw
     }
 }

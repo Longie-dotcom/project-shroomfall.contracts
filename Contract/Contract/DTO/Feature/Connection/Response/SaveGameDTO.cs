@@ -1,5 +1,4 @@
 ﻿using Contract.DTO.Runtime.EntityDomain;
-using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.DTO.Runtime.WorldDomain;
 #if NET9_0
 using TypeGen.Core.TypeAnnotations;

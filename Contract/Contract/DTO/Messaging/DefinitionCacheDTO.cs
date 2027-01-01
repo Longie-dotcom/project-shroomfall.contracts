@@ -28,6 +28,7 @@ namespace Contract.DTO.Messaging
         public List<LifetimeDefinitionDTO> Lifetimes { get; set; } = new List<LifetimeDefinitionDTO>();
         public List<PlantDefinitionDTO> Plants { get; set; } = new List<PlantDefinitionDTO>();
         public List<ProjectileDefinitionDTO> Projectiles { get; set; } = new List<ProjectileDefinitionDTO>();
+        public List<StorageDefinitionDTO> Storages { get; set; } = new List<StorageDefinitionDTO>();
         public List<TriggeredEffectDefinitionDTO> TriggeredEffects { get; set; } = new List<TriggeredEffectDefinitionDTO>();
         public List<EntityDefinitionDTO> Entities { get; set; } = new List<EntityDefinitionDTO>();
 

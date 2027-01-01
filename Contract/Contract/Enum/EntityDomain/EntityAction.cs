@@ -9,7 +9,6 @@ namespace Contract.Enum.EntityDomain
 #endif
     public enum EntityAction : byte
     {
-        // --- Movement ---
         IDLE = 0,
         RUN = 1,
         SWING = 2,
