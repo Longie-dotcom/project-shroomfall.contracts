@@ -44,6 +44,20 @@ namespace Contract.DTO.Definition.EntityDomain.Component
         [TsOptional]
 #endif
         public float? BelowHealthPercent { get; set; }
+#if NET9_0
+        [TsOptional]
+#endif
+        public MinionConfigDTO? MinionConfig { get; set; }
+    }
+
+#if NET9_0
+    [ExportTsInterface(OutputDir = "dto/definition/entity-domain/component")]
+#endif
+    public class MinionConfigDTO
+    {
+        public string EntityDefinitionID { get; set; } = string.Empty;
+        public int Count { get; set; }
+        public float Cooldown { get; set; }
     }
 
 #if NET9_0
