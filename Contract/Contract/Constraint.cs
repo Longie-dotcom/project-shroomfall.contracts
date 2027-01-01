@@ -26,6 +26,8 @@ namespace Contract
         public const int ITEM_DEDUCTED_VALUE = 1;
         public const float CRITICAL_DAMAGE_VALUE = 1.95f; // Add 95% current damage
         public const float LOCK_ACTION_DURATION = 0.2f;
+        public const float LEAP_SPEED = 14f; // tiles per second, for melee weapons with a leap distance
+        public const float PLACEMENT_GRID_SIZE = 0.5f; // placed decorations snap to this, in tiles
         public const float PREFERRED_DISTANCE_MARGIN = 0.5f; // slack around an AI's preferred distance, so it doesn't jitter
         public const int DEFAULT_ECONOMY = 0;
         public const int MAX_PLAYER_NAME_LENGTH = 20;

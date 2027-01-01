@@ -38,6 +38,7 @@
         #region Request
         public const string Move = "Move";
         public const string Chat = "Chat";
+        public const string UseItem = "UseItem";
         #endregion
     }
 }
