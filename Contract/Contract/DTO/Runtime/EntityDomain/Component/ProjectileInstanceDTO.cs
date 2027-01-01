@@ -19,7 +19,6 @@ namespace Contract.DTO.Runtime.EntityDomain.Component
         [TsOptional]
 #endif
         public BeamConfigDTO? BeamConfig { get; set; }
-        // How far the laser gets before a wall stops it
         public float BeamReach { get; set; }
     }
 }
