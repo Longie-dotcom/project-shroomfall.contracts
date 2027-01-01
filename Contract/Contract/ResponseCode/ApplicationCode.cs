@@ -47,6 +47,7 @@
             public static string CurrencyBundleDefinitionNotFound = Format("currency-bundle-definition-not-found");
 
             // Daily Reward Definition Handlers
+            public static string DailyRewardDefinitionAlreadyExists = Format("daily-reward-definition-already-exists");
             public static string DailyRewardDefinitionNotFound = Format("daily-reward-definition-not-found");
             public static string DailyRewardItemNotFound = Format("daily-reward-item-not-found");
 
