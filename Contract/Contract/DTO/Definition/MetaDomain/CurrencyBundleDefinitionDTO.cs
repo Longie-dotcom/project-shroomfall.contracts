@@ -13,6 +13,7 @@ namespace Contract.DTO.Definition.MetaDomain
     {
         public string Id { get; set; } = string.Empty;
         public int Amount { get; set; }
+        public CurrencyType Currency { get; set; }
         public decimal Price { get; set; }
         public CurrencyBundleType Type { get; set; }
         public DateTime CreatedAt { get; set; }

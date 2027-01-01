@@ -12,6 +12,7 @@ namespace Contract.DTO.Feature.Design.Command
     public class UpsertCurrencyBundleDefinitionDTO
     {
         public int Amount { get; set; }
+        public CurrencyType Currency { get; set; }
         public decimal Price { get; set; }
         public CurrencyBundleType Type { get; set; }
         public DateTime ExpiredAt { get; set; }

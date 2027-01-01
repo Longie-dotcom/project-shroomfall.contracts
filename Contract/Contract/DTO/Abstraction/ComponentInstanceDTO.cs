@@ -23,6 +23,7 @@ namespace Contract.DTO.Abstraction
     [JsonDerivedType(typeof(PlantInstanceDTO), typeDiscriminator: "PlantInstanceDTO")]
     [JsonDerivedType(typeof(ProjectileInstanceDTO), typeDiscriminator: "ProjectileInstanceDTO")]
     [JsonDerivedType(typeof(QuestProgressInstanceDTO), typeDiscriminator: "QuestProgressInstanceDTO")]
+    [JsonDerivedType(typeof(StorageInstanceDTO), typeDiscriminator: "StorageInstanceDTO")]
     [JsonDerivedType(typeof(TransformInstanceDTO), typeDiscriminator: "TransformInstanceDTO")]
     [JsonDerivedType(typeof(TriggeredEffectInstanceDTO), typeDiscriminator: "TriggeredEffectInstanceDTO")]
     [JsonDerivedType(typeof(WorldItemPayloadInstanceDTO), typeDiscriminator: "WorldItemPayloadInstanceDTO")]

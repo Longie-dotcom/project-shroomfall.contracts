@@ -9,10 +9,16 @@ service CurrencyService {
         returns (CreditCurrencyResponse);
 }
 
+enum CreditedCurrency {
+    DIAMOND = 0; // proto3 default: a request without a currency comes from before coin bundles
+    COIN = 1;
+}
+
 message CreditCurrencyRequest {
     int64 transaction_id = 1; // UserTransaction.ID, used to ignore repeated calls
     string user_id = 2;
     int32 amount = 3;
+    CreditedCurrency currency = 4;
 }
 
 message CreditCurrencyResponse {

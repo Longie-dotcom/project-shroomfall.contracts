@@ -1,4 +1,5 @@
 using Contract.Enum.IdentityDomain;
+using Contract.Enum.MetaDomain.Currency;
 using System;
 #if NET9_0
 using TypeGen.Core.TypeAnnotations;
@@ -21,6 +22,7 @@ namespace Contract.DTO.Definition.IdentityDomain
         public string UserID { get; set; } = string.Empty;
         public string CurrencyBundleDefinitionID { get; set; } = string.Empty;
         public int Amount { get; set; }
+        public CurrencyType Currency { get; set; }
         public decimal Price { get; set; }
         public DateTime CreatedAt { get; set; }
     }
