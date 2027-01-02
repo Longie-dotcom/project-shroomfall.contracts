@@ -34,5 +34,6 @@ namespace Contract.DTO.Definition.EntityDomain.Component
         public Guid? ID { get; set; }
         public string DefinitionID { get; set; } = string.Empty;
         public int Amount { get; set; }
+        public float DropChance { get; set; } = 100f; // percent, rolled once when the entity spawns
     }
 }

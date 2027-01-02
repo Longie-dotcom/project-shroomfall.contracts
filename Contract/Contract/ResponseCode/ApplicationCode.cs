@@ -313,6 +313,7 @@ namespace ResponseCode
 
             public static string ComponentDTOMappingFailed = Format("component-dto-mapping-failed");
             public static string InvalidAI = Format("invalid-ai");
+            public static string InvalidInventory = Format("invalid-inventory");
             public static string InvalidPlant = Format("invalid-plant");
             public static string InvalidProjectile = Format("invalid-projectile");
             public static string InvalidStorage = Format("invalid-storage");
